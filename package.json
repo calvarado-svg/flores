@@ -1,0 +1,12 @@
+{
+  "name": "yulitza-flores",
+  "version": "1.0.0",
+  "description": "Regalo interactivo con animaciones de flores",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": ["flores", "animacion", "regalo"],
+  "author": "Carlos Alvarado",
+  "license": "MIT"
+}
